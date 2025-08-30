@@ -48,9 +48,7 @@ public class Carro {
 	    }
 
 	    
-//	      Exibe um resumo das informações do carro.
-//	      @return String com detalhes do modelo, cor, motor e dono.
-	    
+	   
 	    public String detalhesCarro() {
 	        return "Modelo: " + modelo +
 	               ", Cor: " + cor +
